@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Hangman Deluxe | Classic Word Guessing Game</title>
+    <!-- Google Fonts -->
+    <link href="https://r.search.yahoo.com/_ylt=AwrFd4Zp5NVpTQIA.6tXNyoA;_ylu=Y29sbwNiZjEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1776834922/RO=10/RU=https%3a%2f%2fwww.w3schools.com%2ftags%2ftag_link.asp/RK=2/RS=XqlPaHMorKCwisGv8HbQNHtlb6E-" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://r.search.yahoo.com/_ylt=AwrEaZGv5NVplQIA2zZXNyoA;_ylu=Y29sbwNiZjEEcG9zAzIEdnRpZAMEc2VjA3Ny/RV=2/RE=1776834991/RO=10/RU=https%3a%2f%2fwww.w3schools.com%2ficons%2ffontawesome_icons_intro.asp/RK=2/RS=1eO9xuoUraoFDIeHZ5fjqPyF2fo-">
+    <!-- Custom CSS (compiled from SCSS) -->
+    <link rel="stylesheet" href="CSS/style.scss">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="JS/game.js"defer></script>
+</head>
+<header>
+    A hangman - word guesing
+</header>
+<body>
+<div class="game-container" id="gameRoot">
+    <div class="game-panel">
+        <div class="hangman-area">
+            <div class="hangman-canvas">
+                <img id="hangmanImage" class="hangman-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23f0dbc0'/%3E%3Ctext x='30' y='110' font-size='16' fill='%23705030'%3EHangman%3C/text%3E%3C/svg%3E" alt="hangman stage">
+            </div>
+        </div>
+        <div class="word-hint-area">
+            <div class="hint-box">
+                <i class="fas fa-lightbulb"></i> <span id="hintText">Loading hint...</span>
+            </div>
+            <div class="word-display" id="wordContainer"></div>
+            <div class="keyboard-section">
+                <div class="guess-input-group">
+                    <input type="text" id="letterInput" maxlength="1" placeholder="Letter" autocomplete="off">
+                    <button id="guessBtn"><i class="fas fa-arrow-right"></i> Guess</button>
+                </div>
+                <div class="used-letters">
+                    <i class="fas fa-history"></i> Used letters: 
+                    <span id="usedLettersList">—</span>
+                </div>
+                <div id="gameMessage" class="message-area">✨ Guess a letter to start!</div>
+                <button id="playAgainBtn" class="play-again-btn"><i class="fas fa-sync-alt"></i> Play Again</button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p> final project made by Rajveer Kaur</p>
+        <p>Hangman Classic Game | 6 wrong guesses = game over </p>
+        </footer>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+    "words": [
+        {
+            "word": "JAVASCRIPT",
+            "hint": "Programming language of the web, runs in browsers"
+        },
+        {
+            "word": "HANGMAN",
+            "hint": "The name of this classic word guessing game"
+        },
+        {
+            "word": "DEVELOPER",
+            "hint": "Someone who writes code and builds applications"
+        },
+        {
+            "word": "VARIABLE",
+            "hint": "Container for storing data values in programming"
+        },
+        {
+            "word": "FUNCTION",
+            "hint": "Reusable block of code that performs a specific task"
+        },
+        {
+            "word": "BROWSER",
+            "hint": "Chrome, Firefox, Safari, Edge are examples"
+        },
+        {
+            "word": "ALGORITHM",
+            "hint": "Step-by-step procedure for solving a problem"
+        },
+        {
+            "word": "DATABASE",
+            "hint": "Organized collection of structured information"
+        },
+        {
+            "word": "KEYBOARD",
+            "hint": "Input device with letters and numbers"
+        },
+        {
+            "word": "MONITOR",
+            "hint": "Display screen for computer output"
+        }
+    ]
+}
